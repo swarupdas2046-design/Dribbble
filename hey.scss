@@ -1,0 +1,700 @@
+@import "img";
+@import "card";
+@import "bottom";
+@import "hover";
+
+@font-face {
+  font-family: ten;
+  src: url(./Poppins-Regular.ttf);
+}
+
+@font-face {
+  font-family: personal;
+  src: url(./ROOSTER\ PERSONAL\ USE.ttf);
+}
+
+@font-face {
+  font-family: ben;
+  src: url(./Transcity\ DEMO.otf);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%,
+}
+
+.box1 {
+  display: flex;
+  align-items: center;
+  height: 92px;
+  width: 100%;
+  background-color: white;
+
+
+  #company {
+    margin-left: 35px;
+    font-family: personal;
+  }
+
+  .nav2 {
+    margin-left: 35px;
+    width: 400px;
+    display: flex;
+    justify-content: center;
+
+    .link {
+      color: black;
+      padding-left: 25px;
+      text-decoration: none;
+    }
+  }
+
+  .nav3 {
+    position: absolute;
+    right: 20px;
+    width: 220px;
+    display: flex;
+
+    .nav-b {
+      margin-left: 10px;
+      padding: 13px 20px;
+      background-color: transparent;
+      border: none;
+      border-radius: 30px;
+      color: black;
+      margin-top: 3px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: all ease 0.1s;
+      font-weight: 600;
+    }
+
+    .nav-b:hover {
+      background-color: black;
+      color: white;
+    }
+
+    .nav-c {
+      margin-left: 10px;
+      padding: 13px 20px;
+      background-color: black;
+      border: none;
+      border-radius: 30px;
+      color: white;
+      margin-top: 3px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: all ease 0.1s;
+      font-weight: 600;
+    }
+  }
+
+}
+
+.box2 {
+  height: 450px;
+  width: 100%;
+  background-color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+
+
+  .left-h {
+    margin-left: 30px;
+    height: 420px;
+    width: 600px;
+    background-color: white;
+    padding-top: 15px;
+
+    h1 {
+      font-family: ben;
+      font-weight: 200;
+      font-size: 60px;
+    }
+
+    .option {
+
+      margin-top: 50px;
+      background-color: white;
+
+      .bite {
+
+        padding: 13px 20px;
+        background-color: white;
+        border: none;
+        border-radius: 30px;
+        color: black;
+
+        font-size: 13px;
+        cursor: pointer;
+        transition: all ease 0.1s;
+
+
+      }
+
+      .bite:hover {
+        color: white;
+        background-color: #3A3546;
+      }
+    }
+
+    .see {
+      margin-top: 20px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: rgba(173, 216, 230, 0.189);
+      border-radius: 70px;
+      padding: 10px;
+
+
+      p {
+        margin-left: 20px;
+        font-size: 20px;
+      }
+
+      .goal {
+        height: 50px;
+        width: 50px;
+        background-color: #EC5E95;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        i {
+          color: white;
+          font-size: 25px;
+        }
+      }
+    }
+
+    .kee {
+      height: 50px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 20px;
+      background-color: white;
+
+      p {
+        font-size: 15px;
+        font-weight: 600;
+      }
+
+      button {
+        padding: 8px 13px;
+        border-radius: 15px;
+        border: 1px solid rgba(0, 0, 0, 0.268);
+        background-color: transparent;
+      }
+
+      button:hover {
+        border: none;
+        background-color: #3a35460e;
+      }
+    }
+
+  }
+
+  .right-h {
+    height: 440px;
+    width: 575px;
+    overflow: hidden;
+    margin-right: 55px;
+
+    video {
+      height: 440px;
+      width: 575px;
+      object-fit: cover;
+      border-radius: 15px;
+    }
+  }
+}
+
+.box3 {
+  margin-left: 40px;
+  margin-top: 50px;
+  height: 70px;
+  width: 93%;
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  gap: 30px;
+  background-color: #F8F8FC;
+  border-radius: 15px;
+
+  button {
+    padding: 13px 20px;
+    background-color: white;
+    border: none;
+    border-radius: 30px;
+    color: black;
+    font-weight: 500;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all ease 0.1s;
+
+    i {
+      color: #9565d5;
+      font-size: 20px;
+    }
+  }
+}
+
+.box4 {
+  margin-left: 40px;
+  margin-top: 15px;
+  height: 50px;
+  width: 93%;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  .middle {
+    button {
+
+      padding: 13px 20px;
+      background-color: white;
+      border: none;
+      border-radius: 30px;
+      color: black;
+
+      font-size: 13px;
+      cursor: pointer;
+      transition: all ease 0.1s;
+
+    }
+
+    button:hover {
+      color: white;
+      background-color: rgba(0, 0, 0, 0.284);
+    }
+
+  }
+
+  .left {
+    button {
+      padding: 10px 24px;
+      border-radius: 5px;
+      border: 0.5px solid rgba(0, 0, 0, 0.219);
+      background-color: white;
+      font-weight: 550;
+    }
+  }
+
+  .right {
+    button {
+      padding: 10px 24px;
+      border-radius: 5px;
+      border: 0.5px solid rgba(0, 0, 0, 0.126);
+      background-color: white;
+      font-weight: 550;
+
+      i {
+        font-size: 17px;
+      }
+    }
+
+  }
+
+}
+
+#main2 {
+  margin-top: 10px;
+  height: 100%;
+  width: 100%;
+  background-color: white;
+  padding: 25px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  grid-area: "card1 card2 card3 card4 "
+    "card5 card6 card7 card8";
+  gap: 35px;
+
+  .card1 {
+    @include card-style;
+
+    img {
+      @include img-style
+    }
+
+    .bottom1 {
+      @include bottom-style
+    }
+  }
+
+  .card1:hover .bottom1 {
+    @include hover-effect;
+  }
+
+  .card2 {
+    @include card-style;
+
+    img {
+      @include img-style;
+    }
+
+    .bottom2 {
+      @include bottom-style;
+    }
+  }
+
+  .card2:hover .bottom2 {
+    @include hover-effect;
+  }
+
+
+  .card3 {
+    @include card-style;
+
+    img {
+      @include img-style;
+    }
+
+    .bottom3 {
+      @include bottom-style
+    }
+  }
+
+  .card3:hover .bottom3 {
+    @include hover-effect;
+  }
+
+
+  .card4 {
+    @include card-style;
+
+    img {
+      @include img-style;
+    }
+
+    .bottom4 {
+      @include bottom-style;
+    }
+  }
+
+  .card4:hover .bottom4 {
+    @include hover-effect;
+  }
+
+  .card5 {
+    @include card-style;
+
+    img {
+      @include img-style;
+    }
+
+    .bottom5 {
+      @include bottom-style;
+    }
+  }
+
+  .card5:hover .bottom5 {
+    @include hover-effect;
+  }
+
+  .card6 {
+    @include card-style;
+
+    img {
+      @include img-style;
+    }
+
+    .bottom6 {
+      @include bottom-style;
+    }
+  }
+
+  .card6:hover .bottom6 {
+    @include hover-effect;
+  }
+
+  .card7 {
+    @include card-style;
+
+    img {
+      @include img-style;
+    }
+
+    .bottom7 {
+      @include bottom-style;
+    }
+  }
+
+  .card7:hover .bottom7 {
+    @include hover-effect;
+  }
+
+  .card8 {
+    @include card-style;
+
+    img {
+      @include img-style;
+    }
+
+    .bottom8 {
+      @include bottom-style;
+    }
+  }
+
+  .card8:hover .bottom8 {
+    @include hover-effect;
+  }
+}
+
+#main3 {
+  height: 100%;
+  width: 100%;
+  background-color: white;
+  padding: 25px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 35px;
+
+
+
+  .card9 {
+    @include card-style;
+
+    img {
+      @include img-style;
+    }
+
+    .bottom9 {
+      @include bottom-style;
+    }
+  }
+
+  .card9:hover .bottom9 {
+    @include hover-effect;
+  }
+
+  .card10 {
+
+    @include card-style;
+
+    img {
+      @include img-style;
+    }
+
+    .bottom10 {
+      @include bottom-style;
+    }
+
+  }
+
+  .card10:hover .bottom10 {
+    @include hover-effect;
+  }
+
+  .card11 {
+    @include card-style;
+
+    img {
+      @include img-style;
+    }
+
+    .bottom11 {
+      @include bottom-style;
+    }
+  }
+
+  .card11:hover .bottom11 {
+    @include hover-effect;
+  }
+
+  .card12 {
+    @include card-style;
+
+    img {
+      @include img-style;
+    }
+
+    .bottom12 {
+      @include bottom-style;
+    }
+  }
+
+  .card12:hover .bottom12 {
+    @include hover-effect;
+  }
+
+  .card13 {
+    @include card-style;
+
+    img {
+      @include img-style;
+    }
+
+    .bottom13 {
+      @include bottom-style;
+    }
+  }
+
+  .card13:hover .bottom13 {
+    @include hover-effect;
+  }
+
+  .card14 {
+    @include card-style;
+
+    img {
+      @include img-style;
+    }
+
+    .bottom14 {
+      @include bottom-style;
+    }
+  }
+
+  .card14:hover .bottom14 {
+    @include hover-effect;
+  }
+
+  .card15 {
+    @include card-style;
+
+    img {
+      @include img-style;
+    }
+
+    .bottom15 {
+      @include bottom-style;
+    }
+  }
+
+  .card15:hover .bottom15 {
+    @include hover-effect;
+  }
+
+  .card16 {
+    @include card-style;
+
+    img {
+      @include img-style;
+    }
+
+    .bottom16 {
+      @include bottom-style;
+    }
+  }
+
+  .card16:hover .bottom16 {
+    @include hover-effect;
+  }
+}
+
+#main4 {
+  height: 100%;
+  width: 100%;
+  background-color: white;
+
+  .upper-top {
+    height: 130px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+
+    button {
+      padding: 20px 24px;
+      color: white;
+      background-color: black;
+      border: none;
+      border-radius: 25px;
+      font-weight: 600;
+      font-size: 13px;
+    }
+
+    button:hover {
+      color: #565564;
+    }
+
+    .arrow {
+      padding: 24px 24px;
+      color: white;
+      background-color: #4D4D4D;
+      border: none;
+      border-radius: 50%;
+      font-weight: 600;
+      font-size: 13px;
+      position: absolute;
+      right: 10px;
+    }
+  }
+
+  .middle {
+    margin-top: 20px;
+    height: 250px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    // gap: 40px;
+    padding: 5px;
+
+    .box {
+      height: 150px;
+      width: 200px;
+      background-color: maroon;
+      border-radius: 5px;
+
+      img {
+        height: 150px;
+        width: 200px;
+        object-fit: cover;
+        border-radius: 5px;
+      }
+    }
+  }
+
+  .semi-bottom {
+    height: 170px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-evenly;
+
+    .social {
+      i {
+        margin-right: 5px;
+        font-size: 25px;
+      }
+    }
+  }
+
+  .bottom {
+    height: 180px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    
+    a {
+      text-decoration: none;
+      color: #3A3546;
+      margin-right: 8px;
+    }
+  }
+  .personal{
+      font-family: personal;
+    }
+}

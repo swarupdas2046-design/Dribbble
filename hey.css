@@ -1,0 +1,1038 @@
+@font-face {
+  font-family: ten;
+  src: url(./Poppins-Regular.ttf);
+}
+@font-face {
+  font-family: personal;
+  src: url(./ROOSTER\ PERSONAL\ USE.ttf);
+}
+@font-face {
+  font-family: ben;
+  src: url(./Transcity\ DEMO.otf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.box1 {
+  display: flex;
+  align-items: center;
+  height: 92px;
+  width: 100%;
+  background-color: white;
+}
+.box1 #company {
+  margin-left: 35px;
+  font-family: personal;
+}
+.box1 .nav2 {
+  margin-left: 35px;
+  width: 400px;
+  display: flex;
+  justify-content: center;
+}
+.box1 .nav2 .link {
+  color: black;
+  padding-left: 25px;
+  text-decoration: none;
+}
+.box1 .nav3 {
+  position: absolute;
+  right: 20px;
+  width: 220px;
+  display: flex;
+}
+.box1 .nav3 .nav-b {
+  margin-left: 10px;
+  padding: 13px 20px;
+  background-color: transparent;
+  border: none;
+  border-radius: 30px;
+  color: black;
+  margin-top: 3px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all ease 0.1s;
+  font-weight: 600;
+}
+.box1 .nav3 .nav-b:hover {
+  background-color: black;
+  color: white;
+}
+.box1 .nav3 .nav-c {
+  margin-left: 10px;
+  padding: 13px 20px;
+  background-color: black;
+  border: none;
+  border-radius: 30px;
+  color: white;
+  margin-top: 3px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all ease 0.1s;
+  font-weight: 600;
+}
+
+.box2 {
+  height: 450px;
+  width: 100%;
+  background-color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+.box2 .left-h {
+  margin-left: 30px;
+  height: 420px;
+  width: 600px;
+  background-color: white;
+  padding-top: 15px;
+}
+.box2 .left-h h1 {
+  font-family: ben;
+  font-weight: 200;
+  font-size: 60px;
+}
+.box2 .left-h .option {
+  margin-top: 50px;
+  background-color: white;
+}
+.box2 .left-h .option .bite {
+  padding: 13px 20px;
+  background-color: white;
+  border: none;
+  border-radius: 30px;
+  color: black;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all ease 0.1s;
+}
+.box2 .left-h .option .bite:hover {
+  color: white;
+  background-color: #3A3546;
+}
+.box2 .left-h .see {
+  margin-top: 20px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgba(173, 216, 230, 0.189);
+  border-radius: 70px;
+  padding: 10px;
+}
+.box2 .left-h .see p {
+  margin-left: 20px;
+  font-size: 20px;
+}
+.box2 .left-h .see .goal {
+  height: 50px;
+  width: 50px;
+  background-color: #EC5E95;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.box2 .left-h .see .goal i {
+  color: white;
+  font-size: 25px;
+}
+.box2 .left-h .kee {
+  height: 50px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  background-color: white;
+}
+.box2 .left-h .kee p {
+  font-size: 15px;
+  font-weight: 600;
+}
+.box2 .left-h .kee button {
+  padding: 8px 13px;
+  border-radius: 15px;
+  border: 1px solid rgba(0, 0, 0, 0.268);
+  background-color: transparent;
+}
+.box2 .left-h .kee button:hover {
+  border: none;
+  background-color: rgba(58, 53, 70, 0.0549019608);
+}
+.box2 .right-h {
+  height: 440px;
+  width: 575px;
+  overflow: hidden;
+  margin-right: 55px;
+}
+.box2 .right-h video {
+  height: 440px;
+  width: 575px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 15px;
+}
+
+.box3 {
+  margin-left: 40px;
+  margin-top: 50px;
+  height: 70px;
+  width: 93%;
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  gap: 30px;
+  background-color: #F8F8FC;
+  border-radius: 15px;
+}
+.box3 button {
+  padding: 13px 20px;
+  background-color: white;
+  border: none;
+  border-radius: 30px;
+  color: black;
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all ease 0.1s;
+}
+.box3 button i {
+  color: #9565d5;
+  font-size: 20px;
+}
+
+.box4 {
+  margin-left: 40px;
+  margin-top: 15px;
+  height: 50px;
+  width: 93%;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.box4 .middle button {
+  padding: 13px 20px;
+  background-color: white;
+  border: none;
+  border-radius: 30px;
+  color: black;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all ease 0.1s;
+}
+.box4 .middle button:hover {
+  color: white;
+  background-color: rgba(0, 0, 0, 0.284);
+}
+.box4 .left button {
+  padding: 10px 24px;
+  border-radius: 5px;
+  border: 0.5px solid rgba(0, 0, 0, 0.219);
+  background-color: white;
+  font-weight: 550;
+}
+.box4 .right button {
+  padding: 10px 24px;
+  border-radius: 5px;
+  border: 0.5px solid rgba(0, 0, 0, 0.126);
+  background-color: white;
+  font-weight: 550;
+}
+.box4 .right button i {
+  font-size: 17px;
+}
+
+#main2 {
+  margin-top: 10px;
+  height: 100%;
+  width: 100%;
+  background-color: white;
+  padding: 25px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  grid-area: "card1 card2 card3 card4 " "card5 card6 card7 card8";
+  gap: 35px;
+}
+#main2 .card1 {
+  position: relative;
+  overflow: hidden;
+  border-radius: 40px;
+}
+#main2 .card1 img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 40px;
+}
+#main2 .card1 .bottom1 {
+  z-index: 999;
+  height: 40%;
+  width: 100%;
+  bottom: -40%;
+  position: absolute;
+  background: linear-gradient(transparent, black);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  padding: 10px;
+}
+#main2 .card1 .bottom1 .style {
+  width: 100px;
+  padding-left: 10px;
+}
+#main2 .card1 .bottom1 .style i {
+  color: black;
+  font-size: 30px;
+  font-weight: 400;
+  background-color: white;
+  border-radius: 50%;
+  background-size: 80px;
+  margin-right: 7px;
+}
+#main2 .card1:hover .bottom1 {
+  bottom: 0% !important;
+  transition: all ease 0.3s;
+}
+#main2 .card2 {
+  position: relative;
+  overflow: hidden;
+  border-radius: 40px;
+}
+#main2 .card2 img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 40px;
+}
+#main2 .card2 .bottom2 {
+  z-index: 999;
+  height: 40%;
+  width: 100%;
+  bottom: -40%;
+  position: absolute;
+  background: linear-gradient(transparent, black);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  padding: 10px;
+}
+#main2 .card2 .bottom2 .style {
+  width: 100px;
+  padding-left: 10px;
+}
+#main2 .card2 .bottom2 .style i {
+  color: black;
+  font-size: 30px;
+  font-weight: 400;
+  background-color: white;
+  border-radius: 50%;
+  background-size: 80px;
+  margin-right: 7px;
+}
+#main2 .card2:hover .bottom2 {
+  bottom: 0% !important;
+  transition: all ease 0.3s;
+}
+#main2 .card3 {
+  position: relative;
+  overflow: hidden;
+  border-radius: 40px;
+}
+#main2 .card3 img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 40px;
+}
+#main2 .card3 .bottom3 {
+  z-index: 999;
+  height: 40%;
+  width: 100%;
+  bottom: -40%;
+  position: absolute;
+  background: linear-gradient(transparent, black);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  padding: 10px;
+}
+#main2 .card3 .bottom3 .style {
+  width: 100px;
+  padding-left: 10px;
+}
+#main2 .card3 .bottom3 .style i {
+  color: black;
+  font-size: 30px;
+  font-weight: 400;
+  background-color: white;
+  border-radius: 50%;
+  background-size: 80px;
+  margin-right: 7px;
+}
+#main2 .card3:hover .bottom3 {
+  bottom: 0% !important;
+  transition: all ease 0.3s;
+}
+#main2 .card4 {
+  position: relative;
+  overflow: hidden;
+  border-radius: 40px;
+}
+#main2 .card4 img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 40px;
+}
+#main2 .card4 .bottom4 {
+  z-index: 999;
+  height: 40%;
+  width: 100%;
+  bottom: -40%;
+  position: absolute;
+  background: linear-gradient(transparent, black);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  padding: 10px;
+}
+#main2 .card4 .bottom4 .style {
+  width: 100px;
+  padding-left: 10px;
+}
+#main2 .card4 .bottom4 .style i {
+  color: black;
+  font-size: 30px;
+  font-weight: 400;
+  background-color: white;
+  border-radius: 50%;
+  background-size: 80px;
+  margin-right: 7px;
+}
+#main2 .card4:hover .bottom4 {
+  bottom: 0% !important;
+  transition: all ease 0.3s;
+}
+#main2 .card5 {
+  position: relative;
+  overflow: hidden;
+  border-radius: 40px;
+}
+#main2 .card5 img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 40px;
+}
+#main2 .card5 .bottom5 {
+  z-index: 999;
+  height: 40%;
+  width: 100%;
+  bottom: -40%;
+  position: absolute;
+  background: linear-gradient(transparent, black);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  padding: 10px;
+}
+#main2 .card5 .bottom5 .style {
+  width: 100px;
+  padding-left: 10px;
+}
+#main2 .card5 .bottom5 .style i {
+  color: black;
+  font-size: 30px;
+  font-weight: 400;
+  background-color: white;
+  border-radius: 50%;
+  background-size: 80px;
+  margin-right: 7px;
+}
+#main2 .card5:hover .bottom5 {
+  bottom: 0% !important;
+  transition: all ease 0.3s;
+}
+#main2 .card6 {
+  position: relative;
+  overflow: hidden;
+  border-radius: 40px;
+}
+#main2 .card6 img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 40px;
+}
+#main2 .card6 .bottom6 {
+  z-index: 999;
+  height: 40%;
+  width: 100%;
+  bottom: -40%;
+  position: absolute;
+  background: linear-gradient(transparent, black);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  padding: 10px;
+}
+#main2 .card6 .bottom6 .style {
+  width: 100px;
+  padding-left: 10px;
+}
+#main2 .card6 .bottom6 .style i {
+  color: black;
+  font-size: 30px;
+  font-weight: 400;
+  background-color: white;
+  border-radius: 50%;
+  background-size: 80px;
+  margin-right: 7px;
+}
+#main2 .card6:hover .bottom6 {
+  bottom: 0% !important;
+  transition: all ease 0.3s;
+}
+#main2 .card7 {
+  position: relative;
+  overflow: hidden;
+  border-radius: 40px;
+}
+#main2 .card7 img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 40px;
+}
+#main2 .card7 .bottom7 {
+  z-index: 999;
+  height: 40%;
+  width: 100%;
+  bottom: -40%;
+  position: absolute;
+  background: linear-gradient(transparent, black);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  padding: 10px;
+}
+#main2 .card7 .bottom7 .style {
+  width: 100px;
+  padding-left: 10px;
+}
+#main2 .card7 .bottom7 .style i {
+  color: black;
+  font-size: 30px;
+  font-weight: 400;
+  background-color: white;
+  border-radius: 50%;
+  background-size: 80px;
+  margin-right: 7px;
+}
+#main2 .card7:hover .bottom7 {
+  bottom: 0% !important;
+  transition: all ease 0.3s;
+}
+#main2 .card8 {
+  position: relative;
+  overflow: hidden;
+  border-radius: 40px;
+}
+#main2 .card8 img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 40px;
+}
+#main2 .card8 .bottom8 {
+  z-index: 999;
+  height: 40%;
+  width: 100%;
+  bottom: -40%;
+  position: absolute;
+  background: linear-gradient(transparent, black);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  padding: 10px;
+}
+#main2 .card8 .bottom8 .style {
+  width: 100px;
+  padding-left: 10px;
+}
+#main2 .card8 .bottom8 .style i {
+  color: black;
+  font-size: 30px;
+  font-weight: 400;
+  background-color: white;
+  border-radius: 50%;
+  background-size: 80px;
+  margin-right: 7px;
+}
+#main2 .card8:hover .bottom8 {
+  bottom: 0% !important;
+  transition: all ease 0.3s;
+}
+
+#main3 {
+  height: 100%;
+  width: 100%;
+  background-color: white;
+  padding: 25px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 35px;
+}
+#main3 .card9 {
+  position: relative;
+  overflow: hidden;
+  border-radius: 40px;
+}
+#main3 .card9 img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 40px;
+}
+#main3 .card9 .bottom9 {
+  z-index: 999;
+  height: 40%;
+  width: 100%;
+  bottom: -40%;
+  position: absolute;
+  background: linear-gradient(transparent, black);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  padding: 10px;
+}
+#main3 .card9 .bottom9 .style {
+  width: 100px;
+  padding-left: 10px;
+}
+#main3 .card9 .bottom9 .style i {
+  color: black;
+  font-size: 30px;
+  font-weight: 400;
+  background-color: white;
+  border-radius: 50%;
+  background-size: 80px;
+  margin-right: 7px;
+}
+#main3 .card9:hover .bottom9 {
+  bottom: 0% !important;
+  transition: all ease 0.3s;
+}
+#main3 .card10 {
+  position: relative;
+  overflow: hidden;
+  border-radius: 40px;
+}
+#main3 .card10 img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 40px;
+}
+#main3 .card10 .bottom10 {
+  z-index: 999;
+  height: 40%;
+  width: 100%;
+  bottom: -40%;
+  position: absolute;
+  background: linear-gradient(transparent, black);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  padding: 10px;
+}
+#main3 .card10 .bottom10 .style {
+  width: 100px;
+  padding-left: 10px;
+}
+#main3 .card10 .bottom10 .style i {
+  color: black;
+  font-size: 30px;
+  font-weight: 400;
+  background-color: white;
+  border-radius: 50%;
+  background-size: 80px;
+  margin-right: 7px;
+}
+#main3 .card10:hover .bottom10 {
+  bottom: 0% !important;
+  transition: all ease 0.3s;
+}
+#main3 .card11 {
+  position: relative;
+  overflow: hidden;
+  border-radius: 40px;
+}
+#main3 .card11 img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 40px;
+}
+#main3 .card11 .bottom11 {
+  z-index: 999;
+  height: 40%;
+  width: 100%;
+  bottom: -40%;
+  position: absolute;
+  background: linear-gradient(transparent, black);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  padding: 10px;
+}
+#main3 .card11 .bottom11 .style {
+  width: 100px;
+  padding-left: 10px;
+}
+#main3 .card11 .bottom11 .style i {
+  color: black;
+  font-size: 30px;
+  font-weight: 400;
+  background-color: white;
+  border-radius: 50%;
+  background-size: 80px;
+  margin-right: 7px;
+}
+#main3 .card11:hover .bottom11 {
+  bottom: 0% !important;
+  transition: all ease 0.3s;
+}
+#main3 .card12 {
+  position: relative;
+  overflow: hidden;
+  border-radius: 40px;
+}
+#main3 .card12 img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 40px;
+}
+#main3 .card12 .bottom12 {
+  z-index: 999;
+  height: 40%;
+  width: 100%;
+  bottom: -40%;
+  position: absolute;
+  background: linear-gradient(transparent, black);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  padding: 10px;
+}
+#main3 .card12 .bottom12 .style {
+  width: 100px;
+  padding-left: 10px;
+}
+#main3 .card12 .bottom12 .style i {
+  color: black;
+  font-size: 30px;
+  font-weight: 400;
+  background-color: white;
+  border-radius: 50%;
+  background-size: 80px;
+  margin-right: 7px;
+}
+#main3 .card12:hover .bottom12 {
+  bottom: 0% !important;
+  transition: all ease 0.3s;
+}
+#main3 .card13 {
+  position: relative;
+  overflow: hidden;
+  border-radius: 40px;
+}
+#main3 .card13 img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 40px;
+}
+#main3 .card13 .bottom13 {
+  z-index: 999;
+  height: 40%;
+  width: 100%;
+  bottom: -40%;
+  position: absolute;
+  background: linear-gradient(transparent, black);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  padding: 10px;
+}
+#main3 .card13 .bottom13 .style {
+  width: 100px;
+  padding-left: 10px;
+}
+#main3 .card13 .bottom13 .style i {
+  color: black;
+  font-size: 30px;
+  font-weight: 400;
+  background-color: white;
+  border-radius: 50%;
+  background-size: 80px;
+  margin-right: 7px;
+}
+#main3 .card13:hover .bottom13 {
+  bottom: 0% !important;
+  transition: all ease 0.3s;
+}
+#main3 .card14 {
+  position: relative;
+  overflow: hidden;
+  border-radius: 40px;
+}
+#main3 .card14 img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 40px;
+}
+#main3 .card14 .bottom14 {
+  z-index: 999;
+  height: 40%;
+  width: 100%;
+  bottom: -40%;
+  position: absolute;
+  background: linear-gradient(transparent, black);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  padding: 10px;
+}
+#main3 .card14 .bottom14 .style {
+  width: 100px;
+  padding-left: 10px;
+}
+#main3 .card14 .bottom14 .style i {
+  color: black;
+  font-size: 30px;
+  font-weight: 400;
+  background-color: white;
+  border-radius: 50%;
+  background-size: 80px;
+  margin-right: 7px;
+}
+#main3 .card14:hover .bottom14 {
+  bottom: 0% !important;
+  transition: all ease 0.3s;
+}
+#main3 .card15 {
+  position: relative;
+  overflow: hidden;
+  border-radius: 40px;
+}
+#main3 .card15 img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 40px;
+}
+#main3 .card15 .bottom15 {
+  z-index: 999;
+  height: 40%;
+  width: 100%;
+  bottom: -40%;
+  position: absolute;
+  background: linear-gradient(transparent, black);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  padding: 10px;
+}
+#main3 .card15 .bottom15 .style {
+  width: 100px;
+  padding-left: 10px;
+}
+#main3 .card15 .bottom15 .style i {
+  color: black;
+  font-size: 30px;
+  font-weight: 400;
+  background-color: white;
+  border-radius: 50%;
+  background-size: 80px;
+  margin-right: 7px;
+}
+#main3 .card15:hover .bottom15 {
+  bottom: 0% !important;
+  transition: all ease 0.3s;
+}
+#main3 .card16 {
+  position: relative;
+  overflow: hidden;
+  border-radius: 40px;
+}
+#main3 .card16 img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 40px;
+}
+#main3 .card16 .bottom16 {
+  z-index: 999;
+  height: 40%;
+  width: 100%;
+  bottom: -40%;
+  position: absolute;
+  background: linear-gradient(transparent, black);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  padding: 10px;
+}
+#main3 .card16 .bottom16 .style {
+  width: 100px;
+  padding-left: 10px;
+}
+#main3 .card16 .bottom16 .style i {
+  color: black;
+  font-size: 30px;
+  font-weight: 400;
+  background-color: white;
+  border-radius: 50%;
+  background-size: 80px;
+  margin-right: 7px;
+}
+#main3 .card16:hover .bottom16 {
+  bottom: 0% !important;
+  transition: all ease 0.3s;
+}
+
+#main4 {
+  height: 100%;
+  width: 100%;
+  background-color: white;
+}
+#main4 .upper-top {
+  height: 130px;
+  width: 100%;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+}
+#main4 .upper-top button {
+  padding: 20px 24px;
+  color: white;
+  background-color: black;
+  border: none;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 13px;
+}
+#main4 .upper-top button:hover {
+  color: #565564;
+}
+#main4 .upper-top .arrow {
+  padding: 24px 24px;
+  color: white;
+  background-color: #4D4D4D;
+  border: none;
+  border-radius: 50%;
+  font-weight: 600;
+  font-size: 13px;
+  position: absolute;
+  right: 10px;
+}
+#main4 .middle {
+  margin-top: 20px;
+  height: 250px;
+  width: 100%;
+  background-color: white;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 5px;
+}
+#main4 .middle .box {
+  height: 150px;
+  width: 200px;
+  background-color: maroon;
+  border-radius: 5px;
+}
+#main4 .middle .box img {
+  height: 150px;
+  width: 200px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 5px;
+}
+#main4 .semi-bottom {
+  height: 170px;
+  width: 100%;
+  background-color: white;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-evenly;
+}
+#main4 .semi-bottom .social i {
+  margin-right: 5px;
+  font-size: 25px;
+}
+#main4 .bottom {
+  height: 180px;
+  width: 100%;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+#main4 .bottom a {
+  text-decoration: none;
+  color: #3A3546;
+  margin-right: 8px;
+}
+#main4 .personal {
+  font-family: personal;
+}/*# sourceMappingURL=hey.css.map */

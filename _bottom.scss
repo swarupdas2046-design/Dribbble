@@ -1,0 +1,28 @@
+@mixin bottom-style(){
+     z-index: 999;
+           height: 40%;
+           width: 100%;
+           bottom: -40%;
+           position: absolute;
+          background: linear-gradient(transparent , black);
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          color: white;
+          padding: 10px;
+
+.style{
+    width: 100px;
+    padding-left: 10px;
+    i{
+        color: black;
+        font-size: 30px;
+        font-weight: 400;
+        background-color: white;
+        border-radius: 50%;
+        background-size: 80px;
+        margin-right: 7px;
+    }
+}
+
+}
